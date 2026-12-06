@@ -1,8 +1,8 @@
 {
   "appId": "price-checker",
-  "version": 2026120603,
+  "version": 2026120604,
   "file": "bundle.enc",
-  "sha256": "a45d5a6d92e4316def943fd50438f6389a2a684d2c48c0b0a0904d019890a4fe",
+  "sha256": "fd2a5b8c37664851f3872874ff659e8461f64747d167c0af46ed17404f34e6a8",
   "algorithm": "AES-256-GCM",
-  "signature": "MEUCIAszyn/nqk0B9GsZfIW6MQhPB7L2R8ISSt/E7eImm7BWAiEAy6a21M0t7Wv/LOqMdnogQ8Y63AnVqj3L679UQ7rtJRg="
+  "signature": "MEQCIFOhsq3n1TmD/5MIJVLk9lwsRd27/D0SS6HXC21E33koAiBVPKtKbdAj1MG/fdApGH7E+B/kRG2H1jjoWEatihr2tw=="
 }

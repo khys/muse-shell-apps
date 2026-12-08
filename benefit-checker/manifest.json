@@ -1,15 +1,13 @@
 {
   "appId": "benefit-checker",
-  "version": 2026120801,
+  "version": 2026120901,
   "file": "bundle.enc",
-  "sha256": "f9c77a172915beb363e2b19d77d18bdeae9b291f0247ebc2583b535fc1a66881",
+  "sha256": "764f55c80e1c339951d2d777915e35d9150865e4bc5ecc68e5dc02b154c82144",
   "algorithm": "AES-256-GCM",
-  "signature": "MEUCIHXGRxMqlGU0VQeTikDOyPt+rydpeE028/7TsVKjOycMAiEA3lUmXRnCI2yhFExgpa8b5J4hVpdIAO8oCpXgPGTWgno=",
+  "signature": "MEYCIQCePk0oKEt5A7XtRtlJ9JtjAvUVWIfJEmZVcwwVVuZ0ywIhAPvcTUEu2/E7LFFPHxIAri0ajc6neKcaxVpMSHj5E26z",
   "domains": [
-    "auth.benefit-one.inc",
+    "benefit-one.inc",
     "club-off.com",
-    "life.bs.benefit-one.inc",
-    "life.cr.benefit-one.inc",
     "www.tokyu-cosmos.jp",
     "yutai.jafnavi.jp",
     "yutai.saisoncard.co.jp"

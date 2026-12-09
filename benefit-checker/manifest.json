@@ -1,10 +1,10 @@
 {
   "appId": "benefit-checker",
-  "version": 2026120907,
+  "version": 2026120908,
   "file": "bundle.enc",
-  "sha256": "44ad2428ae5987257a3455a73bb8efc9e5b63e2ce92eb68bf3c3f9d647f3bbf1",
+  "sha256": "6e10ba025d9fd63dba2b2545c588cc552e665d1116ad13b05028525360f6cd37",
   "algorithm": "AES-256-GCM",
-  "signature": "MEQCIEEg/OgQi/qXFJjLaFXR5G9y+vByzxEu2i/SZ448ijIZAiBpp1jLe6rjMpqq2QZlweEuQf699OSYqgwBw+U6iT0BGw==",
+  "signature": "MEYCIQDhIxd6ymUgzQD1XxovvkyRfHGVUZWfGHx8mLFckgYBWwIhAM5Y/U3xYFt2jQsV9po4lr9+n5x8+zZU81qW6HgJhu6b",
   "domains": [
     "benefit-one.inc",
     "club-off.com",

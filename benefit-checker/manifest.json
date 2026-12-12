@@ -1,16 +1,17 @@
 {
   "appId": "benefit-checker",
-  "version": 2026120909,
+  "version": 2026121201,
   "file": "bundle.enc",
-  "sha256": "3c1c172a286b5a8ac0842de7aa97d225ec7bdf1ec6a3e615be59a4b573707458",
+  "sha256": "7c66e9963b2956938b1a69eae476ee8a193691578f6ec8ae50511c80ec0ad067",
   "algorithm": "AES-256-GCM",
-  "signature": "MEUCIQDx7pj5o8XgcBo70nPBiDWXY70506+Jh6zG3jJHBOcJ8QIgcQisaQAZRVVp/RhVx6tvH+D5/H2qrcgiqV0/qQOnQsI=",
+  "signature": "MEYCIQCKHygzsUHmRGAfc8P0EMhtKVW5tNialcJqxE4TSFYZwAIhAJkwGWhubMWcPTx19qZYy6GO5maRiGMza/Dd//pLaPkA",
   "domains": [
     "benefit-one.inc",
     "club-off.com",
     "jaf.or.jp",
     "jafnavi.jp",
     "jtb.co.jp",
+    "livable.co.jp",
     "saisoncard.co.jp",
     "sonysonpo.co.jp",
     "tokyu-cosmos.jp"

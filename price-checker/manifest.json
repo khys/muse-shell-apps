@@ -1,10 +1,10 @@
 {
   "appId": "price-checker",
-  "version": 2026122101,
+  "version": 2026122301,
   "file": "bundle.enc",
-  "sha256": "8614e992ea838e0de3e93128e5023cce8442b0c8e002e2e401befe19bb718af5",
+  "sha256": "ac28af72628c54300015dcf811320ed5678a9113c2463f81492d03404ec1dcd2",
   "algorithm": "AES-256-GCM",
-  "signature": "MEQCICG9LPPNDn5GaiZSraU8enu5bAp37uIT556zIJeegBxfAiAoKAhcs/eOoKfHe6rmGfjqGd0EZMBkA2xgaLPoBFnRMQ==",
+  "signature": "MEUCIQDRNWs57iNzDaizTVXNuKeqXOJOEa2Jh8G47Xp21vCmIgIgLsEiyiVExHlGkDEr4qehX55qlI3oJKBz6uK2qZpZYWI=",
   "domains": [
     "rakuten.co.jp",
     "shopping.yahooapis.jp"
